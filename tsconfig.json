@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "preserve",
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true
+  },
+  "include": ["playwright.config.ts", "tests"]
+}
